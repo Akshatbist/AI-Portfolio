@@ -23,7 +23,7 @@ Launchline voice and agents:
 He built real-time conversational AI with Twilio Media Streams and the OpenAI Realtime API (1,000+ minutes of testing). Plan-execute-repair agents support 10+ tools and 25+ operations. RAG covers 8+ modules over 2,000+ documents, plus OCR for structured document extraction.
 
 Experience - Citi:
-Sept 2026 – Present. Generative AI Application Developer, Irving, TX. Akshat builds and ships generative AI applications within Citi's U.S. Personal Banking technology organization, turning LLM capabilities into reliable, production-grade tools for internal business teams.
+Sept 2026 – Present. Generative AI Application Developer, Irving, TX. Akshat builds and ships customer-facing generative AI applications in Citi's U.S. Personal Banking organization, taking LLM-powered features from prototype to production for real users at scale.
 
 Experience - CALSys Lab:
 Jan 2026 – May 2026. Machine Learning Engineer, Pomona, CA. Akshat built machine learning solutions for cybersecurity using Python, PyTorch, and deep learning. He engineered feature extraction and preprocessing across 50,000+ records for NSF-funded DarkMiner research, evaluated 12+ model configurations, and optimized ML workflows and batching to cut preprocessing and experiment prep time by about 40%. He worked with researchers to turn cybersecurity problems into practical ML systems.
