@@ -7,7 +7,7 @@ const TIMELINE_DATA = [
     year: "Sept 2026 – Present",
     title: "Generative AI Application Developer",
     company: "Citi (Irving, TX)",
-    description: "Building and shipping customer-facing generative AI applications in Citi's U.S. Personal Banking organization, taking LLM-powered features from prototype to production for real users at scale.",
+    description: "Building and shipping customer-facing generative AI applications, taking LLM-powered features from prototype to production for real users at scale.",
   },
   {
     year: "May 2026 – Present",
