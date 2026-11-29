@@ -4,10 +4,10 @@ import { Reveal } from "./Reveal";
 
 const TIMELINE_DATA = [
   {
-    year: "July 2026 – Present",
-    title: "Solution Advisor",
-    company: "ADT (San Jose, CA)",
-    description: "Consults with homeowners and businesses on security, automation, and connected technology. Runs discovery, designs solutions, manages the sales lifecycle, and partners with installation teams on successful deployments.",
+    year: "Sept 2026 – Present",
+    title: "Junior Generative AI Application Developer",
+    company: "Citi (Irving, TX)",
+    description: "Builds and ships generative AI applications within Citi's U.S. Personal Banking technology organization, turning LLM capabilities into reliable, production-grade tools for internal business teams.",
   },
   {
     year: "May 2026 – Present",
