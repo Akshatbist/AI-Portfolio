@@ -4,7 +4,6 @@ import icons from "./icons.tsx";
 import acneDetector from "./acneDetector.png";
 import launchlinePic from "./launchline.png";
 import sidekickPic from "./sidekick.png";
-import ChatbotUI from "./ChatbotUI";
 import Magnetic from "./components/Magnetic";
 import { Reveal } from "./components/Reveal";
 import { ScrambleText } from "./components/ScrambleText";
@@ -249,7 +248,6 @@ const App = () => {
             <div className="line"></div>
           </nav>
         </header>
-        <ChatbotUI />
         <Section id="home" className="hero-section">
           <div className="minimal-hero">
             <h1 className="minimal-title">

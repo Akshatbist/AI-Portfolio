@@ -16,7 +16,6 @@ import supabaseIcon from "./supabase-original.svg";
 import tensorflowIcon from "./tensorflow-original.svg";
 import huggingfaceicon from "./hf-logo.svg";
 import awsicon from "./amazonwebservices-original-wordmark.svg";
-import chatboticon from "./chatbot-icon.svg";
 import burgericon from "./menu.svg";
 import vitelogo from "./Vitejs-logo.svg.png";
 import vercellogo from "./orig.png";
@@ -41,7 +40,6 @@ export default {
   tensorflowIcon,
   huggingfaceicon,
   awsicon,
-  chatboticon,
   burgericon,
   vitelogo,
   vercellogo,
