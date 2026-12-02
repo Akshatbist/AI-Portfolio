@@ -415,9 +415,6 @@ const App = () => {
                 <strong>Email:</strong> <a href="mailto:akshatbist04@gmail.com" className="contact-link">akshatbist04@gmail.com</a>
               </p>
               <p>
-                <strong>Phone:</strong> <a href="tel:+15105131854" className="contact-link">+1 (510)-513-1854</a>
-              </p>
-              <p>
                 <strong>Location:</strong> California
               </p>
             </div>
