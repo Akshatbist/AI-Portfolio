@@ -294,7 +294,7 @@ const App = () => {
                   <div className="editorial-text">
                     <h3 className="editorial-greeting">AI Engineer</h3>
                     <p className="editorial-paragraph">
-                      I design and ship customer-facing AI systems, from contractor workflow assistants at <strong>Launchline</strong> to conversation intelligence in <strong>Sidekick</strong>. My work spans RAG, real-time voice, agentic tools, and consultative solution design. I focus on turning messy operational problems into production software people can actually use.
+                      I'm an AI Engineer who builds customer-facing AI systems that people actually use. At <strong>Citi</strong>, I build generative AI applications for customers and modernize legacy systems. On my own, I've built <strong>Launchline</strong>, an AI platform that automates contractor workflows, and <strong>Sidekick</strong>, which turns sales conversations into automated follow-ups. My work spans RAG, real-time voice, agentic workflows, and API design, and I focus on turning messy operational problems into production software.
                     </p>
                   </div>
                 </div>
