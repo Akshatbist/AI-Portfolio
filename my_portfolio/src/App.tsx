@@ -253,7 +253,7 @@ const App = () => {
             <h1 className="minimal-title">
               <ScrambleText text="AKSHAT BIST" delay={0.2} />
             </h1>
-            <p className="minimal-subtitle">AI Solutions Engineer</p>
+            <p className="minimal-subtitle">AI Engineer</p>
             <div className="minimal-socials">
               <Magnetic>
                 <a href="https://github.com/Akshatbist" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
@@ -292,7 +292,7 @@ const App = () => {
                     />
                   </div>
                   <div className="editorial-text">
-                    <h3 className="editorial-greeting">AI Solutions Engineer</h3>
+                    <h3 className="editorial-greeting">AI Engineer</h3>
                     <p className="editorial-paragraph">
                       I design and ship customer-facing AI systems, from contractor workflow assistants at <strong>Launchline</strong> to conversation intelligence in <strong>Sidekick</strong>. My work spans RAG, real-time voice, agentic tools, and consultative solution design. I focus on turning messy operational problems into production software people can actually use.
                     </p>

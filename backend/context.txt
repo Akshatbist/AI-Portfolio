@@ -8,7 +8,7 @@ Citizenship: US Citizen
 Location: Dallas, TX
 
 Overview:
-Akshat Bist is an AI Solutions Engineer and full-stack builder who designs customer-facing AI systems for real business operations. His work focuses on RAG, conversational voice AI, agentic workflows, and production SaaS used by contractors and sales teams. He currently works as a Generative AI Application Developer at Citi in Irving, TX.
+Akshat Bist is an AI Engineer and full-stack builder who designs customer-facing AI systems for real business operations. His work focuses on RAG, conversational voice AI, agentic workflows, and production SaaS used by contractors and sales teams. He currently works as a Generative AI Application Developer at Citi in Irving, TX.
 
 Personal Profile:
 Akshat is a curious, highly motivated engineer who likes turning messy operational problems into reliable software. He values clear communication, structured thinking, and shipping systems people can actually use. Outside of software, he enjoys strength training, boxing, soccer, videography, and studying psychology and learning theory.
