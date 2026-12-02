@@ -13,7 +13,6 @@ import type { ProjectData } from "./components/ProjectModal";
 import { NotFound } from "./components/NotFound";
 import profilepic from "./profile_pic.jpg";
 import { useForm, ValidationError } from "@formspree/react";
-import resume from "./Akshat_Resume.pdf";
 import pokerpic from "./pokerAI.png";
 
 const formKey = import.meta.env.VITE_FORM_URL;
@@ -271,7 +270,7 @@ const App = () => {
                 </a>
               </Magnetic>
               <Magnetic>
-                <a href={resume} target="_blank" rel="noopener noreferrer" aria-label="Resume">
+                <a href="/Akshat_Bist_Resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Resume">
                   <img src={icons.resumelogo} alt="" className="minimal-icon" />
                 </a>
               </Magnetic>
