@@ -415,7 +415,7 @@ const App = () => {
                 <strong>Email:</strong> <a href="mailto:akshatbist04@gmail.com" className="contact-link">akshatbist04@gmail.com</a>
               </p>
               <p>
-                <strong>Location:</strong> California
+                <strong>Location:</strong> Dallas, TX
               </p>
             </div>
             <ContactForm />
@@ -423,7 +423,7 @@ const App = () => {
         </Section>
         
         <footer className="minimal-footer">
-          <p>© {new Date().getFullYear()} Akshat Bist. Engineered in California.</p>
+          <p>© {new Date().getFullYear()} Akshat Bist.</p>
         </footer>
       </div>
       <ProjectModal 
