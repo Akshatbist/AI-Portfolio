@@ -265,7 +265,7 @@ const App = () => {
                 </a>
               </Magnetic>
               <Magnetic>
-                <a href="mailto:abist@cpp.edu" aria-label="Email">
+                <a href="mailto:akshatbist04@gmail.com" aria-label="Email">
                   <img src={icons.emailIcon} alt="" className="minimal-icon" />
                 </a>
               </Magnetic>
