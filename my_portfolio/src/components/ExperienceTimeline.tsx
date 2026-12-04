@@ -5,7 +5,7 @@ import { Reveal } from "./Reveal";
 const TIMELINE_DATA = [
   {
     year: "Sept 2026 – Present",
-    title: "Generative AI Application Developer",
+    title: "AI Engineer",
     company: "Citi (Irving, TX)",
     description: "Building and shipping generative AI applications that real users interact with, and modernizing legacy systems.",
   },
